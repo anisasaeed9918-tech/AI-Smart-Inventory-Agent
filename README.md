@@ -84,5 +84,5 @@ The goal of this project is to help retail businesses reduce stockouts, avoid ov
 ## 👩‍💻 Developed By
 
 Anisa Saeed  
-MS / Research Project  
+AI agent development project
 2026
